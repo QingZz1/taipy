@@ -21,10 +21,6 @@ import pytest
 if util.find_spec("playwright"):
     from playwright._impl._page import Page
 
-from taipy.gui import Gui, Html
-from taipy.gui.servers.fastapi import _FastAPIServer
-from taipy.gui.servers.flask import _FlaskServer
-
 
 @pytest.mark.teste2e
 def test_html_render_with_style(page: "Page", gui: Gui, helpers):
