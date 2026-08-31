@@ -22,6 +22,7 @@ import tempfile
 import time
 import typing as t
 import warnings
+from collections.abc import Iterator, Sequence
 from importlib import metadata, util
 from inspect import currentframe, getabsfile, iscoroutinefunction, ismethod, ismodule
 from pathlib import Path
