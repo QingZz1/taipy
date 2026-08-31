@@ -11,7 +11,9 @@
 
 import pathlib
 
-import pytest
+import os
+import re
+from typing import List, Optional
 
 from taipy.gui import Gui
 
