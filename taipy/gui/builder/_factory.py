@@ -17,7 +17,7 @@ from .._renderers.factory import _Factory
 class _BuilderFactory(_Factory):
     @staticmethod
     def create_element(gui, element_type: str, properties: t.Dict[str, t.Any]) -> t.Union[t.Tuple[str, str], str]:
-        builder_html = _Factory.call_builder(gui, element_type, properties, True)
+        builder_html = _Factory.call_builder(gui, element_type, properties)
         if builder_html is None:
             return f"<div>INVALID SYNTAX - Element is '{element_type}'", "div"
         return builder_html
