@@ -13,7 +13,6 @@ import os
 
 from flask import Flask
 
-from . import api
 from .commons.encoder import _CustomEncoder
 from .extensions import apispec
 
