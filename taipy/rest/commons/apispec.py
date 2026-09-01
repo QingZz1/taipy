@@ -12,11 +12,10 @@
 from apispec import APISpec
 from apispec.exceptions import APISpecError
 from apispec.ext.marshmallow import MarshmallowPlugin
-from apispec_webframeworks.flask import FlaskPlugin
 from flask import Blueprint, jsonify, render_template
 
 
-class FlaskRestfulPlugin(FlaskPlugin):
+class FlaskRestfulPlugin(MarshmallowPlugin):
     """Small plugin override to handle flask-restful resources"""
 
     @staticmethod
